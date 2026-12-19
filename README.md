@@ -12,15 +12,13 @@ A printed circuit board for evaluating an AVR microcontroller.
 - [Gerber archive](Manufacturing/Gerber/Gerber.zip)
 - [NC drill archive](Manufacturing/Gerber/NC%20Drill.zip) with round-hole and slot drill files
 
-## PCB Images
+# PCB Images
 
-### 3D View
+## 3D View
 
-![Populated AVR evaluation board in 3D](Images/01-pcb-3d.png)
+![3D view of the populated PCB](01-pcb-3d.png)
 
-### 2D View
+## 2D View
 
-![Routed AVR evaluation board in 2D](Images/02-pcb-2d.png)
-## License
+![2D view of the routed PCB](02-pcb-2d.png)
 
-Original project materials owned by the author are available under the [MIT License](LICENSE). Third-party materials retain their respective terms.
